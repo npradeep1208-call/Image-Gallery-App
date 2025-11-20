@@ -1,0 +1,266 @@
+
+#sbar{
+        position: relative;
+        top: -87px;
+        left: 900px;
+        width: 500px;
+        height: 25px;
+
+}
+#img1{
+height:50px;
+width: 50px;
+position: relative;
+top: -62px;
+left: -550px;
+cursor: pointer;
+}
+
+
+#p1{
+position: relative;
+top: 10px;
+margin-left: 85px;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 30px;
+cursor: pointer;
+}
+
+#first3{
+    position: relative;
+    left: 900px;
+    top: -75px;
+    font-size: 32px;
+    cursor: pointer;
+}
+
+#first2{
+    position: relative;
+    left: 395px;
+    top: -79px;
+    cursor: pointer;
+}
+
+.sec{
+    background-color: gainsboro;
+    height: 40px;
+    position: relative;
+    top: -65px;
+    flex-wrap: wrap;
+   
+}
+
+.rightnag li{
+    display: inline;
+    padding: 30px;
+    position: relative;
+    left: 833px;
+    top: 10px;
+    cursor: pointer;
+    
+
+
+}
+.rightnag li a{
+    text-decoration: none;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+}
+
+#car1
+{
+     height: 200px;
+     width: 350px;
+     border-radius: 10px;
+}
+
+#car1:hover{
+    cursor: pointer;
+    box-shadow: 10px red;
+}
+
+#ani1{
+    height: 200px;
+     width: 350px;
+     border-radius: 10px;
+     cursor: pointer;
+}
+
+#nat1{
+    height: 200px;
+     width: 350px;
+     border-radius: 10px;
+     cursor: pointer;
+}
+
+#ami1{
+    height: 200px;
+     width: 350px;
+     border-radius: 10px;
+     cursor: pointer;
+}
+
+#car2{
+   height: 200px;
+     width: 350px;
+     border-radius: 10px;
+     cursor: pointer;
+}
+
+#ani2{
+    height: 200px;
+     width: 350px;
+     border-radius: 10px;
+     cursor: pointer;
+}
+
+#nat2{
+    height: 200px;
+     width: 350px;
+     border-radius: 10px;
+     cursor: pointer;
+}
+
+#ami2{
+    height: 200px;
+     width: 350px;
+     border-radius: 10px;
+     cursor: pointer;
+}
+
+#car3{
+    height: 200px;
+     width: 350px;
+     border-radius: 10px;
+     cursor: pointer;
+
+}
+
+#nat3{
+    height: 200px;
+     width: 350px;
+     border-radius: 10px;
+     cursor: pointer;
+}
+
+#ani3{
+    height: 200px;
+     width: 350px;
+     border-radius: 10px;
+     cursor: pointer;
+
+}
+
+#ami3{
+    height: 200px;
+     width: 350px;
+     border-radius: 10px;
+     cursor: pointer;
+}
+
+#car4{
+    height: 200px;
+     width: 350px;
+     border-radius: 10px;
+     cursor: pointer;
+}
+
+#ani4{
+    height: 200px;
+     width: 350px;
+     border-radius: 10px;
+     cursor: pointer;
+}
+
+#nat4{
+    height: 200px;
+     width: 350px;
+     border-radius: 10px;
+     cursor: pointer;
+}
+
+#ami4{
+    height: 200px;
+     width: 350px;
+     border-radius: 10px;
+     cursor: pointer;
+}
+
+#car5{
+    height: 200px;
+     width: 350px;
+     border-radius: 10px;
+     cursor: pointer;
+}
+
+#ani5{
+    height: 200px;
+     width: 350px;
+     border-radius: 10px;
+     cursor: pointer;
+}
+
+#nat5{
+    height: 200px;
+     width: 350px;
+     border-radius: 10px;
+     cursor: pointer;
+}
+
+#ami5{
+    height: 200px;
+     width: 350px;
+     border-radius: 10px;
+     cursor: pointer;
+}
+
+.th{
+    
+    display: grid;
+    grid-template-columns: auto auto auto auto; 
+
+
+}
+.th div{
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.th img{
+    cursor: pointer;
+}
+
+.th img:hover{
+    transform: scale(0.8) rotate(-15deg);
+    box-shadow: 0 32px 75px black;
+}
+
+.full-img{
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(40, 39, 39, 0.768);
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+
+.full-img img{
+    width: 90%;
+    max-width: 500px;
+
+}
+
+.full-img span{
+    position:absolute;
+    top: 5%;
+    right: 5%;
+    font-size: 30px;
+    color:white;
+    cursor: pointer;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
